@@ -358,9 +358,9 @@ WEATHER-PWA-2
 ### [11-04-2024] [![Day Status](https://img.shields.io/badge/Status-Completed-green)]()[![Hours Worked](https://img.shields.io/badge/Hours%20Worked-2%20hrs-black)]()
 - **Author:** @jlahire
 - **Tasks:**
-1. build a project timeline
-2. convert DEVLOG.md to GitHub wiki pages
-3. explore making repo a github project for better progress tracking
+  1. build a project timeline
+  2. convert DEVLOG.md to GitHub wiki pages
+  3. explore making repo a github project for better progress tracking
 - **Progress made:**
   1. I created the project timeline and feel pretty good about my progress. I decided on my end date and roughly how many hours I want to commit to the project as a whole. See [timeline](https://github.com/jlahire/weather-pwa-2/wiki/Timeline). 
   2. I also converted my DEVLOG.md to GitHub Wiki Pages. It was not as difficult as I thought it would be because I was able to basically copy and paste everything. See [wiki](https://github.com/jlahire/weather-pwa-2/wiki).
@@ -381,8 +381,9 @@ WEATHER-PWA-2
 ### [11-04-2024] [![Day Status](https://img.shields.io/badge/Status-untouched-red)]()[![Hours Worked](https://img.shields.io/badge/Hours%20Worked-0%20hrs-black)]()
 - **Author:** @devName
 - **Tasks:**
-1. [task1]
-2. [task2]
+  1. Clean up GUI
+  2. Add Chart.js
+  3. Fix any issues
 - **Progress made:**
   1. [progress] 
   2. [progress] 
