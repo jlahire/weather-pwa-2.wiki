@@ -17,7 +17,7 @@
 
 </details>
 
-<sub>LaHire Weather PWA Documentation | Licensed under [MIT](LICENSE.md)</sub>
+<sub>LaHire Weather PWA Documentation | Licensed under [MIT](https://github.com/jlahire/weather-pwa-2/blob/master/LICENSE.md)</sub>
 
 </div>
 <!-- End custom footer -->
