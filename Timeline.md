@@ -15,19 +15,19 @@ O = Planned
 ## Completed
 
 ### Setup (Oct 15-16)
-- File setup and documentation: 11 hrs
+- File setup and documentation
 - Set up core files and repo
 
 ### Backend (Oct 17-23)
-- Weather API and Python work: 14.5 hrs
+- Weather API and Python work
 - Got basic frontend structure working
 
 ### Local Test (Oct 30-Nov 1)
-- Testing and fixes: 9.5 hrs
+- Testing and fixes
 - Got local testing working with Flask
 
 ### Current (Nov 4)
-- Timeline and documentation: 2 hrs
+- Timeline and documentation
 - GitHub wiki setup
 
 ## Next Steps
