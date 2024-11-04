@@ -3,7 +3,7 @@
 
 <div align="center">
 
-[Home](Home) | [Daily Development Log](Daily-Development-Log) | [Documents](Documents) | [Resources](Web-Resources) | [Timeline](Project-Timeline)
+[Home](Home) | [Daily Dev Log](Daily-Dev-Log) | [Documents](Documents) | [Resources](Web-Resources) | [Timeline](Project-Timeline)
 
 ![Last Updated](https://img.shields.io/badge/Last%20Updated-November%202024-brightgreen)
 [![Project Status](https://img.shields.io/badge/Status-In%20Development-yellow)](https://github.com/username/LaHire-Weather/projects)
