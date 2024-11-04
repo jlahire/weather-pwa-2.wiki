@@ -1,3 +1,37 @@
+### Overview
+The purpose of this development log is to keep track of progress and allow readers to see the entire development process and what has gone into this project.
+```
+File Structure:
+
+WEATHER-PWA-2
+├── frontend
+│   ├── css
+│   │   └── style.css
+│   ├── js
+│   │   └── app.js
+│   ├── test-frontend
+│   │   ├── test-css
+│   │   │   └── test-styles.css
+│   │   ├── test-js
+│   │   │   └── test-app.js
+│   │   ├── test-index.html
+│   │   ├── test-manifest.json
+│   │   ├── test-weather.py
+│   ├── icon.2.png
+│   ├── icon.png
+│   ├── index.html
+│   ├── manifest.json
+│   └── sw.js
+├── netlify
+│   └── functions
+│       └── weather.py
+├── netlify.toml
+├── LICENSE.md
+├── README.md
+└── requirements.txt
+```
+
+
 ### [10-15-2024] [![Day Status](https://img.shields.io/badge/Status-Completed-green)]()[![Hours Worked](https://img.shields.io/badge/Hours%20Worked-5%20hrs-black)]()
 - **Author:** @jlahire
 - **Tasks:**
