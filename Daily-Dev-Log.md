@@ -355,23 +355,44 @@ WEATHER-PWA-2
   3. Made the test responses simpler but kept the same data structure so the frontend still works
 
 
-
-## Current Log
-### [MM-DD-YYYY] [![Day Status](https://img.shields.io/badge/Status-Untouched-red)]()[![Hours Worked](https://img.shields.io/badge/Hours%20Worked-0%20hrs-black)]()
-- **Author:** @devName
+### [11-04-2024] [![Day Status](https://img.shields.io/badge/Status-Completed-green)]()[![Hours Worked](https://img.shields.io/badge/Hours%20Worked-2%20hrs-black)]()
+- **Author:** @jlahire
 - **Tasks:**
 1. build a project timeline
 2. convert DEVLOG.md to GitHub wiki pages
 3. explore making repo a github project for better progress tracking
 - **Progress made:**
-  1. [progress]
+  1. I created the project timeline and feel pretty good about my progress. I decided on my end date and roughly how many hours I want to commit to the project as a whole. See [timeline](https://github.com/jlahire/weather-pwa-2/wiki/Timeline). 
+  2. I also converted my DEVLOG.md to GitHub Wiki Pages. It was not as difficult as I thought it would be because I was able to basically copy and paste everything. See [wiki](https://github.com/jlahire/weather-pwa-2/wiki).
+  3. I spent probably 45 minutes working on the README.md file to make sure it was finished up. I added the API section reviewing previous dev logs to make sure I could explain it. 
 - **Next steps:**
-  1. [nextSteps]
+  1. Clean up GUI
+  2. Add Chart.js
+  3. Fix any issues
 - **Comments:**
-  - [comments]
+  - I feel pretty accomplished today. I stayed withing my timeframe(mostly) and got a decent amount of work completed. 
 - **Challenges faced:**
-  1. [challenge1]
-  2. [challenge2]
+  1. Understanding how the API works
+  2. Creating the first wiki page
 - **Solutions found:**
-  1. [solution1]
-  2. [solution2]
+  1. Revisited older dev logs to read about how I built the API call and checking out the web resource for [api](https://github.com/jlahire/weather-pwa-2/wiki/Web-Resources#api) so that I could make sure I understood it correctly and how to explain its use for the README.md update.
+
+## Current Log
+### [11-04-2024] [![Day Status](https://img.shields.io/badge/Status-untouched-red)]()[![Hours Worked](https://img.shields.io/badge/Hours%20Worked-0%20hrs-black)]()
+- **Author:** @devName
+- **Tasks:**
+1. [task1]
+2. [task2]
+- **Progress made:**
+  1. [progress] 
+  2. [progress] 
+- **Next steps:**
+  1. Clean up GUI
+  2. Add Chart.js
+  3. Fix any issues
+- **Comments:**
+  - [comments] 
+- **Challenges faced:**
+  1. [challenge]
+- **Solutions found:**
+  1. [solution]
