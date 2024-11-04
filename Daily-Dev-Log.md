@@ -388,9 +388,7 @@ WEATHER-PWA-2
   1. [progress] 
   2. [progress] 
 - **Next steps:**
-  1. Clean up GUI
-  2. Add Chart.js
-  3. Fix any issues
+  1. [nextStep]
 - **Comments:**
   - [comments] 
 - **Challenges faced:**
