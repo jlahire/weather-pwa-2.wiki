@@ -378,7 +378,7 @@ WEATHER-PWA-2
   1. Revisited older dev logs to read about how I built the API call and checking out the web resource for [api](https://github.com/jlahire/weather-pwa-2/wiki/Web-Resources#api) so that I could make sure I understood it correctly and how to explain its use for the README.md update.
 
 ## Current Log
-### [11-04-2024] [![Day Status](https://img.shields.io/badge/Status-untouched-red)]()[![Hours Worked](https://img.shields.io/badge/Hours%20Worked-0%20hrs-black)]()
+### [mm-dd-yyyy] [![Day Status](https://img.shields.io/badge/Status-untouched-red)]()[![Hours Worked](https://img.shields.io/badge/Hours%20Worked-0%20hrs-black)]()
 - **Author:** @devName
 - **Tasks:**
   1. Clean up GUI
