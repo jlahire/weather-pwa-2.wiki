@@ -6,7 +6,7 @@ My first attempt at this project got really complicated and I made the mistake o
 
 For this attempt I spent about 8 hours reading/watching all the resources in [Documents](DEVLOG.md#documents) and [Web Resources](DEVLOG.md#web-resources) The plan this time is to build the PWA according to the recommended set up. I will attempt to use python where I can but wont compromise the project for it.   
 
-See the [DEVLOG.md](DEVLOG.md) for the development process. I will make note all challenges and solutions found as well as all the people, documents and resources that helped me get this project started and running.
+I will make note all challenges and solutions found as well as all the people, documents and resources that helped me get this project started and running. 
 
 - [Daily Development Log](Development-Log)
 - [Challenges](Challenges)
