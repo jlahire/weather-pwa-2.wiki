@@ -14,7 +14,6 @@
 
 * Updated: 11-04-2024
 * Editor: jlahire
-* [Page History](https://github.com/username/LaHire-Weather/wiki/_history)
 
 </details>
 
