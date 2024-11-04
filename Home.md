@@ -13,7 +13,7 @@ For this attempt I spent about 8 hours reading/watching all the resources in [Do
 
 I will make note all challenges and solutions found as well as all the people, documents and resources that helped me get this project started and running. 
 
-- [Daily Development Log](Development-Log)
+- [Daily Dev Log](Dev-Log)
 - [Challenges](Challenges)
 - [Documents](Documents)
 - [Web Resources](Web-Resources)
