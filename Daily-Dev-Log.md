@@ -397,18 +397,10 @@ WEATHER-PWA-2
   1. Modified toml file
   2. Will work on tomorrow
 
-## Current Log
-### [11-6-2024] [![Day Status](https://img.shields.io/badge/Status-Ongoing-yellow)]()[![Hours Worked](https://img.shields.io/badge/Hours%20Worked-0%20hrs-black)]()
+## Final Log
+### [11-6-2024] [![Day Status](https://img.shields.io/badge/Status-Ongoing-yellow)]()[![Hours Worked](https://img.shields.io/badge/Hours%20Worked-2%20hrs-black)]()
 - **Author:** @jlahire
 - **Tasks:**
   1. Trouble shoot string error
 - **Progress made:**
-  1. [placeholder]
-- **Next steps:**
-  1. [placeholder]
-- **Comments:**
-  - [placeholder]
-- **Challenges faced:**
-  1. [placeholder]
-- **Solutions found:**
-  1. [placeholder]
+  1. No progress was made on this front. I attempted a few fixes that were suggested online but in the end the issue might be with the limitations Netlify has for functions. I can’t confirm this but I’m going to bring this project to a close and may return to this at a later time. I’ve thoroughly enjoyed working on it and have learned a ton from the entire process.
