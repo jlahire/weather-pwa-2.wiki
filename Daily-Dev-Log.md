@@ -398,7 +398,7 @@ WEATHER-PWA-2
   2. Will work on tomorrow
 
 ## Final Log
-### [11-6-2024] [![Day Status](https://img.shields.io/badge/Status-Ongoing-yellow)]()[![Hours Worked](https://img.shields.io/badge/Hours%20Worked-2%20hrs-black)]()
+### [11-6-2024] [![Day Status](https://img.shields.io/badge/Status-Completed-green)]()[![Hours Worked](https://img.shields.io/badge/Hours%20Worked-2%20hrs-black)]()
 - **Author:** @jlahire
 - **Tasks:**
   1. Trouble shoot string error
