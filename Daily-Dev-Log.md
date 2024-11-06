@@ -404,3 +404,9 @@ WEATHER-PWA-2
   1. Trouble shoot string error
 - **Progress made:**
   1. No progress was made on this front. I attempted a few fixes that were suggested online but in the end the issue might be with the limitations Netlify has for functions. I can’t confirm this but I’m going to bring this project to a close and may return to this at a later time. I’ve thoroughly enjoyed working on it and have learned a ton from the entire process.
+  2. Below are images of successfully deploying on Netlify as a PWA as well as successfully “adding to Home Screen” as a pseudo app.
+![](https://github.com/jlahire/weather-pwa-2/blob/master/images/netlify-deploy.jpeg)
+
+![](https://github.com/jlahire/weather-pwa-2/blob/master/images/added-to-homescreen.jpeg)
+
+![](https://github.com/jlahire/weather-pwa-2/blob/master/images/working-PWA-app.jpeg)
