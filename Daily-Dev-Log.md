@@ -377,9 +377,8 @@ WEATHER-PWA-2
 - **Solutions found:**
   1. Revisited older dev logs to read about how I built the API call and checking out the web resource for [api](https://github.com/jlahire/weather-pwa-2/wiki/Web-Resources#api) so that I could make sure I understood it correctly and how to explain its use for the README.md update.
 
-## Current Log
 ### [11-5-2024] [![Day Status](https://img.shields.io/badge/Status-Completed-green)]()[![Hours Worked](https://img.shields.io/badge/Hours%20Worked-3%20hrs-black)]()
-- **Author:** @devName
+- **Author:** @jlahire
 - **Tasks:**
   1. Clean up GUI
   2. Add Chart.js
@@ -397,3 +396,19 @@ WEATHER-PWA-2
 - **Solutions found:**
   1. Modified toml file
   2. Will work on tomorrow
+
+## Current Log
+### [11-6-2024] [![Day Status](https://img.shields.io/badge/Status-Ongoing-yellow)]()[![Hours Worked](https://img.shields.io/badge/Hours%20Worked-0%20hrs-black)]()
+- **Author:** @jlahire
+- **Tasks:**
+  1. Trouble shoot string error
+- **Progress made:**
+  1. [placeholder]
+- **Next steps:**
+  1. [placeholder]
+- **Comments:**
+  - [placeholder]
+- **Challenges faced:**
+  1. [placeholder]
+- **Solutions found:**
+  1. [placeholder]
