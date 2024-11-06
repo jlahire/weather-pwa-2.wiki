@@ -378,20 +378,22 @@ WEATHER-PWA-2
   1. Revisited older dev logs to read about how I built the API call and checking out the web resource for [api](https://github.com/jlahire/weather-pwa-2/wiki/Web-Resources#api) so that I could make sure I understood it correctly and how to explain its use for the README.md update.
 
 ## Current Log
-### [mm-dd-yyyy] [![Day Status](https://img.shields.io/badge/Status-untouched-red)]()[![Hours Worked](https://img.shields.io/badge/Hours%20Worked-0%20hrs-black)]()
+### [11-5-2024] [![Day Status](https://img.shields.io/badge/Status-Completed-green)]()[![Hours Worked](https://img.shields.io/badge/Hours%20Worked-3%20hrs-black)]()
 - **Author:** @devName
 - **Tasks:**
   1. Clean up GUI
   2. Add Chart.js
   3. Fix any issues
 - **Progress made:**
-  1. [progress] 
-  2. [progress] 
+  1. I didn’t work at all on the GUI. Instead I focused on adding chartjs to my app.js file and making sure everything was pathed correctly and ready for deployment. I did 3 successful deployment attempts but still got a json error on Firefox which I was able to fix after reading about that error on Netlify blogs and the issue was in my toml file I was telling Netlify to treat every file as json. Once that was fixed I got the same error and switch browsers because in the Netlify blog it was mentioned that chrome seemed to give better error messages. Turned out I was also getting a String error. This is something I’ll need to work on tomorrow.
 - **Next steps:**
-  1. [nextStep]
+  1. Trouble shoot string error
+  2. Make GUI look better
 - **Comments:**
-  - [comments] 
+  - I forgot to complete this devlog yesterday. Today is actually 11-6. I’m glad that I had a successful deploy yesterday but I was hoping to have zero errors.
 - **Challenges faced:**
-  1. [challenge]
+  1. JSON error
+  2. String error
 - **Solutions found:**
-  1. [solution]
+  1. Modified toml file
+  2. Will work on tomorrow
