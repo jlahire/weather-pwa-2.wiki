@@ -4,6 +4,7 @@
 [![Project Status](https://img.shields.io/badge/Status-Incomplete-orange)]()
 [![Total Hours Worked](https://img.shields.io/badge/Project%20Hours-45hrs-black)]()
 
+[![Netlify Status](https://api.netlify.com/api/v1/badges/152db7d3-7523-4fc7-90af-81f058e1fe3e/deploy-status)](https://app.netlify.com/sites/jlahire-weather/deploys)
 
 This Progressive Web App(PWA) is a revamp of a extension of my final project for CEIS110 Intro to Programming. The project involved using noaa_sdk and matplotlib to create a simple Python program that takes zipcode, country, and start/end date as parameters to pull weather data from NOAA sensors. After completing that project I attempted to take it a step further by making a app version of it for my phone. Because I do not know or have the time to learn how to create iOS/Android apps I opted for creating a PWA knowing it can be 'added to the home screen' as a psuedo app.
 
