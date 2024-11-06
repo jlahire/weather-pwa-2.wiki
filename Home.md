@@ -1,6 +1,6 @@
 # jLaHire Weather PWA Wiki
 
-[![Final Update(https://img.shields.io/badge/Last%20Updated-11--6--2024-brightgreen)]()
+[![Final Update](https://img.shields.io/badge/Last%20Updated-11--6--2024-brightgreen)]()
 [![Project Status](https://img.shields.io/badge/Status-Incomplete-orange)]()
 [![Total Hours Worked](https://img.shields.io/badge/Project%20Hours-45hrs-black)]()
 
